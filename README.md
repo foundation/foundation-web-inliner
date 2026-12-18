@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Emails continues as [Inky](https://github.com/foundation/inky), which inlines CSS itself.
+
 # Web Inliner
 
 This is the [web inliner](http://foundation.zurb.com/emails/inliner.html) used on the Foundation for Emails marketing site. The files generated here are copied to the Foundation marketing site codebase.
